@@ -1,0 +1,155 @@
+# Customer Churn Prediction using Machine Learning
+
+## Project Overview
+
+Customer churn is one of the biggest challenges faced by subscription-based businesses such as telecom, banking, insurance, and SaaS companies. Losing existing customers can significantly impact business revenue, so predicting which customers are likely to leave is an important business problem.
+
+In this project, I built a Customer Churn Prediction model using multiple Machine Learning algorithms. The goal was to compare different classification models and identify the one that performs best for predicting customer churn.
+
+---
+
+## Problem Statement
+
+The objective of this project is to predict whether a customer is likely to churn based on customer demographics, account information, and service usage.
+
+Target Variable:
+
+* **Churn**
+
+  * 1 = Customer will leave the company
+  * 0 = Customer will stay with the company
+
+---
+
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* XGBoost
+* LightGBM
+* CatBoost
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
+
+---
+
+## Machine Learning Workflow
+
+The project follows a complete Machine Learning pipeline:
+
+1. Data Collection
+2. Data Cleaning
+3. Exploratory Data Analysis (EDA)
+4. Data Preprocessing
+5. Feature Encoding
+6. Feature Scaling
+7. Train-Test Split
+8. Model Building
+9. Model Evaluation
+10. Model Comparison
+11. Best Model Selection
+
+---
+
+## Machine Learning Algorithms Used
+
+The following classification algorithms were trained and compared:
+
+* Logistic Regression
+* Decision Tree
+* Random Forest
+* AdaBoost
+* Gradient Boosting
+* XGBoost
+* LightGBM
+* CatBoost
+
+---
+
+## Model Evaluation Metrics
+
+Each model was evaluated using the following performance metrics:
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* Confusion Matrix
+* Classification Report
+
+---
+
+## Model Performance
+
+| Model               |   Accuracy | Precision |     Recall |   F1 Score |
+| ------------------- | ---------: | --------: | ---------: | ---------: |
+| Gradient Boosting   | **80.13%** |    66.55% |     50.53% |     57.45% |
+| Logistic Regression |     79.91% |    64.26% | **54.81%** | **59.16%** |
+| CatBoost            |     79.56% |    64.33% |     51.60% |     57.27% |
+| AdaBoost            |     79.49% |    63.67% |     52.94% |     57.81% |
+| LightGBM            |     79.42% |    63.46% |     52.94% |     57.73% |
+| Random Forest       |     79.06% |    63.39% |     50.00% |     55.90% |
+| XGBoost             |     78.07% |    60.12% |     51.60% |     55.54% |
+| Decision Tree       |     72.96% |    49.11% |     51.60% |     50.33% |
+
+---
+
+## Best Model
+
+Although Gradient Boosting achieved the highest overall accuracy (**80.13%**), Logistic Regression produced the highest Recall (**54.81%**) and the highest F1 Score (**59.16%**).
+
+Since customer churn prediction focuses on identifying customers who are likely to leave, Recall and F1 Score are important evaluation metrics in addition to Accuracy.
+
+---
+
+## Confusion Matrix (Logistic Regression)
+
+```
+[[921 114]
+ [169 205]]
+```
+
+### Interpretation
+
+* 921 customers were correctly predicted as non-churn.
+* 205 customers were correctly predicted as churn.
+* 114 customers were incorrectly predicted as churn.
+* 169 actual churn customers were missed by the model.
+
+---
+
+## Classification Report
+
+| Class         | Precision | Recall | F1 Score |
+| ------------- | --------: | -----: | -------: |
+| Non-Churn (0) |      0.84 |   0.89 |     0.87 |
+| Churn (1)     |      0.64 |   0.55 |     0.59 |
+
+Overall Accuracy: **80%**
+
+---
+
+## Key Learnings
+
+During this project, I learned:
+
+* Data preprocessing techniques
+* Feature encoding and scaling
+* Building multiple classification models
+* Ensemble Learning algorithms
+* Model comparison using multiple evaluation metrics
+* Understanding Precision, Recall, F1 Score, and Confusion Matrix
+* Selecting the most suitable model based on business requirements instead of relying only on accuracy
+
+---
+
+## Conclusion
+
+This project demonstrates a complete end-to-end Machine Learning workflow for customer churn prediction.
+
+Instead of selecting a model based only on accuracy, multiple evaluation metrics were compared to understand each model's strengths and weaknesses. Gradient Boosting achieved the highest accuracy, while Logistic Regression showed strong performance in identifying churn customers through higher Recall and F1 Score.
+
+This project helped strengthen my understanding of supervised learning, ensemble learning, model evaluation, and practical machine learning implementation.
